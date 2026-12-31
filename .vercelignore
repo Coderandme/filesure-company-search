@@ -1,0 +1,9 @@
+.git/
+.local-tools/
+ai-chats/
+tests/
+test-results/
+playwright-report/
+Project scope.txt
+scripts/export-chat.py
+scripts/review-public-files.py

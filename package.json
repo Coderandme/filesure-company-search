@@ -1,0 +1,46 @@
+{
+  "name": "search_page",
+  "version": "1.0.0",
+  "description": "Local company search over the supplied fictional company dataset",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "format": "prettier --write src scripts tests playwright.config.ts index.html",
+    "predev": "npm run data:prepare",
+    "dev": "vite --host 127.0.0.1",
+    "build": "npm run data:prepare && npm run typecheck && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:e2e": "playwright test",
+    "data:prepare": "tsx scripts/prepare-data.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/data.test.ts tests/search.test.ts",
+    "check": "npm run data:prepare && npm run typecheck && npm test",
+    "search": "tsx scripts/search.ts",
+    "benchmark": "tsx scripts/benchmark.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.2",
+    "@fontsource-variable/manrope": "^6.0.0",
+    "fuse.js": "^7.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "csv-parse": "^7.0.3",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.18",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
+  }
+}

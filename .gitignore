@@ -1,0 +1,11 @@
+node_modules/
+dist/
+src/data/companies.json
+*.tsbuildinfo
+.vercel/
+.env*
+!.env.example
+playwright-report/
+test-results/
+/Project scope.txt
+/.local-tools/
