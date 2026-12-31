@@ -1,8 +1,12 @@
 # Company Search
 
-Company search over the supplied list of 600 fictional companies. The React frontend, validated data preparation, and local search engine are implemented. Public deployment is the next stage.
+Company search over the supplied list of 600 fictional companies. The React frontend, validated data preparation, and local search engine are implemented and deployed publicly on Vercel.
+
+Live website: [Company Search](https://filesure-company-search-pink-mu.vercel.app).
 
 Source repository: [Coderandme/filesure-company-search](https://github.com/Coderandme/filesure-company-search).
+
+The current production deployment was published through the Vercel CLI. Automatic deployments from GitHub are not connected yet: Vercel needs repository access through its GitHub integration. To enable them, connect this repository in the Vercel project's Git settings. Until then, deploy changes using the CLI.
 
 ## Run locally
 

@@ -592,3 +592,18 @@ Vercel needs you to sign in directly. Open https://vercel.com/oauth/device?user_
 Vercel sign-in succeeded. The latest chat export includes the one-time login code, so I’ll mask that code in the public copy and mark the redaction explicitly. I’ll keep an untouched original in the ignored local-tools folder; the rest of the exported message text will remain unchanged.
 
 
+## Assistant — 2026-12-31T12:16:40.776Z
+
+The final checks and build passed. The reviewed project is committed with the approved CSV, code, tests, documentation, and chat export. `Project scope.txt`, environment files, Vercel credentials, and the untouched local chat copy are excluded. I’m pushing the complete project now, then deploying it.
+
+
+## Assistant — 2026-12-31T12:18:10.910Z
+
+GitHub is pushed, and Vercel reports the production deployment as ready. I’m checking the assigned public URL and live search now. Vercel couldn’t connect the GitHub repository for automatic deployments, so that connection still needs attention; the current deployment succeeded from the local project.
+
+
+## Assistant — 2026-12-31T12:19:56.861Z
+
+The live site opens without sign-in, and production checks passed for all 600 records, typo and typing-prefix search, filters, no-results guidance, and mobile layout. I’m adding the live link to the repository documentation and refreshing the chat export. Automatic redeployment remains unconnected because Vercel still needs access to the GitHub repository.
+
+

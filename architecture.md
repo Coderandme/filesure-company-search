@@ -1,6 +1,6 @@
 # Company Search — High-Level Architecture
 
-Status: implemented locally. Data preparation, the search engine, and the responsive frontend are complete. GitHub and Vercel deployment remain pending.
+Status: implemented and deployed. The code is public at `https://github.com/Coderandme/filesure-company-search` and the live application is at `https://filesure-company-search-pink-mu.vercel.app`. The initial production release used the Vercel CLI; the automatic GitHub-to-Vercel connection still requires repository access through Vercel's GitHub integration.
 
 ## 1. Overall approach
 
@@ -58,7 +58,7 @@ Typing a search does not trigger an AI or backend API call.
 | Source control | Store source code, dataset, documentation, and authentic AI chat exports | Public GitHub repository |
 | Hosting | Serve the public application without sign-in | Vercel connected to GitHub |
 
-These components are implemented and installed locally. The GitHub repository and Vercel deployment are the remaining external integrations.
+These components, the public GitHub repository, and Vercel production hosting are in place. The GitHub-triggered deployment connection shown below remains to be enabled; the current production release was uploaded with the Vercel CLI.
 
 ## 3. Frontend responsibilities
 
@@ -155,4 +155,4 @@ Keep the search logic separate from UI components so relevance can be tested dir
 
 ## 8. Scope of this document
 
-This document describes the implemented components and how they connect. See `README.md` for the folder structure and commands, and `search-behaviors.md` for matching and interface behaviour. The deployment diagram describes the remaining release workflow. The walkthrough video is handled by the project owner. AI chat files must be authentic exports of the conversations, not reconstructed summaries.
+This document describes the implemented components and how they connect. See `README.md` for the folder structure and commands, and `search-behaviors.md` for matching and interface behaviour. The deployment diagram shows the intended automatic release workflow; the initial release used a CLI upload. The walkthrough video is handled by the project owner. AI chat files are extracted from recorded public messages, with an explicitly labelled security redaction of the one-time sign-in code; the unedited original remains local.

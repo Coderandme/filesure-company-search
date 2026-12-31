@@ -1,6 +1,6 @@
 # Expected Search Behaviours
 
-This is the implemented behaviour contract, verified locally through core and desktop/mobile browser tests. Examples use the supplied company list. Public deployment remains pending; typo matching returns candidates rather than guaranteeing a user's intent.
+This is the implemented behaviour contract, verified through core and desktop/mobile browser tests and published on Vercel. Examples use the supplied company list. Typo matching returns candidates rather than guaranteeing a user's intent.
 
 ## 1. Searchable fields
 
