@@ -607,3 +607,38 @@ GitHub is pushed, and Vercel reports the production deployment as ready. I’m c
 The live site opens without sign-in, and production checks passed for all 600 records, typo and typing-prefix search, filters, no-results guidance, and mobile layout. I’m adding the live link to the repository documentation and refreshing the chat export. Automatic redeployment remains unconnected because Vercel still needs access to the GitHub repository.
 
 
+## Assistant — 2026-12-31T12:20:39.543Z
+
+Published:
+
+- [Live website](https://filesure-company-search-pink-mu.vercel.app)
+- [Public GitHub repository](https://github.com/Coderandme/filesure-company-search)
+- [Reviewed AI chat export](https://github.com/Coderandme/filesure-company-search/tree/main/ai-chats)
+
+`Project scope.txt` is ignored. The CSV is included, as you approved. The chat’s one-time login code is redacted; an untouched original remains local.
+
+All **61 core tests**, **26 browser checks**, and live production checks passed.
+
+Automatic future deployments still need the [GitHub connection enabled in Vercel](https://vercel.com/ai-apps1/filesure-company-search/settings/git). The current site is live and publicly accessible.
+
+## User — 2026-12-31T12:20:40.420Z
+
+Just so we're on the same page, in the Vercel, we do not need to add the AI chat and all. We only need to push it to GitHub.
+
+
+## Assistant — 2026-12-31T12:20:45.458Z
+
+Yes, exactly. AI chats belong in **GitHub only**.
+
+The existing `.vercelignore` already excludes `ai-chats/` from Vercel uploads. Vercel serves only the built website.
+
+## User — 2026-12-31T12:47:36.470Z
+
+Okay, um, let's export the AI chat. Do we have the AI chat file now with all our data?
+
+
+## Assistant — 2026-12-31T12:47:39.770Z
+
+The chat file exists. I’ll refresh it to include our latest messages, then check the export and scan it for sensitive information again.
+
+
